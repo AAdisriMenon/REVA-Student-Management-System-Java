@@ -2,12 +2,6 @@
 
 Console-based Java OOP mini project for REVA University student records, grading, fees, and syllabus demonstrations.
 
-| Field | Detail |
-|---|---|
-| **Course** | B.Sc. (BSTCs) Sem V — Java Programming (Units I & II) |
-| **Author** | A Adisri Menon — SRN: `R24SA001` |
-| **Institution** | REVA University, Bengaluru |
-| **Environment** | Java SE (JDK 17+) |
 
 ## Features
 - **Registration** — SRN, department, semester, credits, hostel, scholarship.
